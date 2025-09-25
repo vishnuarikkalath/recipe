@@ -1,0 +1,71 @@
+<div class="container-fluid">
+  <div class="row">
+    @if(isSidebaropen)
+   { <div class="col-lg-3">
+      
+      <app-sidebar></app-sidebar>
+    
+    </div>}
+    <div [class]="colWidth">
+      <div class="row bg-warning text-light p-3">
+
+        <div class="d-flex align-items-center justify-content-between">
+          <h2>
+            <button (click)="menuBtnClick()" class="btn"><i class="fa-solid fa-bars text-light fa-2x"></i></button>
+            Welcome To Admin Dashboard
+          </h2>
+          <div class="dropdown">
+            <button type="button" data-bs-toggle="dropdown" class="btn dropdown-toggle text-light">
+              <i class="fa-solid fa-user fa-lg"></i>
+            </button>
+            <ul class="dropdown-menu text-center">
+              <li><button (click)="logout()" class="btn fw-bolder">Logout</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+      <div class="col-lg-3">
+        <div class="bg-info rounded text-light p-2 text-center"><i class="fa-solid fa-users fa-2x"></i>
+        <span class="fs-2 ms-3">Users</span>
+        <h2>{{userCount}}</h2>
+        </div>
+      </div>
+      <div class="col-lg-3">
+         <div style="background-color: blueviolet;" class="rounded text-light p-2 text-center"><i class="fa-solid fa-bowl-food fa-2xl"></i>
+         <span class="fs-2 ms-3">Recipies</span>
+         <h2>{{recipeCount}}</h2>
+         </div>
+      </div>
+      <div class="col-lg-3">
+         <div  class="bg-danger rounded text-light p-2 text-center"><i class="fa-solid fa-download fa-2xl"></i>
+         <span class="fs-2 ms-3">Downloads</span>
+         <h2>{{downloadCount}}</h2>
+         </div>
+      </div>
+      <div class="col-lg-3">
+         <div style="background-color: gray; height: 95px;" class=" rounded text-light p-2 text-center "><i class="fa-solid fa-message fa-2xl"></i>
+         <span class="fs-2 ms-3">Notification</span>
+         <h5>You have <span><a routerLink="/admin/feedback-list">{{requestCount}}</a></span> New Request</h5>
+         </div>
+      </div>
+      
+    </div>
+
+    <div class="row mt-5">
+
+      <div class="col-lg-8">
+       <div id="chartContainer" style="width: 100%; height: 400px; "></div>
+      </div>
+      <div class="col-lg-4">
+        <mat-card class="demo-inline-calendar-card">
+
+<mat-calendar [(selected)]="selected"></mat-calendar>
+</mat-card>
+      </div>
+
+    </div>
+  </div>
+</div>
+    

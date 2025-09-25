@@ -1,0 +1,17 @@
+<h1 class="text-center fw-bold mt-5">Login</h1>
+<p class="text-center fw-bold mt-4">More than 100 plus Recipes from around the world</p>
+<div>
+         <div class="border shadow " style="margin: 50px 290px; height: 500px; ">
+            <div style="padding-left: 100px;">
+                <h2 style="font-family: Avro;" class="fw-bolder text-secondary mt-5 mb-5"><span> <i class="fa-solid fa-graduation-cap fa-xl"></i></span>Cookpedia</h2>
+               <form [formGroup]="loginForm" (ngSubmit)="login()" >
+                  <input formControlName="email" type="text" placeholder="E mail" name="email" class="mb-3 rounded-2 border border-1 pe-5 pb-2 name"><br>
+                  <input type="text" formControlName="password" placeholder="Password" name="password" class="mb-3 rounded-2 border border-1 pe-5 pb-2 name"><br>
+
+  
+                  
+                  <button type="submit" class="btn text-center text-light fw-bolder w-50" style="font-family: Avro;margin-left: 50px; margin-top: 50px; background-color:skyblue">Login</button>
+               </form>
+            </div>
+
+</div>

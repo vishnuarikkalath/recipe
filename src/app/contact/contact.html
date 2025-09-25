@@ -1,0 +1,86 @@
+
+<app-header></app-header>
+<div  style="margin: 0px 89.5px ;height: 300px;background-color: orange">
+   <h1 class="fw-bold text-light text-center" style="padding-top: 100px;font-family: Arvo;">Contact Us</h1>
+    <p class="fw-bold text-light text-center pt-5 fs-5" style=" font-family: Arvo;">Lorem ipsum dolor sit amet consectetur adipisicing elit. At repellat incidunt repellendus dicta temporibus, <br> fhhh tukkdvhn rerum fugiat qui, praesentium debitis doloribus error neque, quod cum ullam nisi vero maiores fuga commodi</p>
+</div>
+
+<div class="row" style="margin: 50px 0px;">
+    <div class="col-6 ps-5"  >
+         <h1 style=" font-family: Arvo; margin-left: 70px;" class="fw-bold">Get In Touch</h1>
+         <p style=" font-family: Arvo;margin-left: 70px;" class="fw-bold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia blanditiis sapiente quia <br> distinctio exercitationem, tempora natus commodi consequatur. Rerum, nisi libero! <br> A ipsa voluptatem assumenda vitae tempora, quaerat minima error?</p>
+
+         <div style="margin-right: 500px;">
+             <div class="d-flex justify-content-center" >
+                <div class="d-flex justify-content-center align-items-center" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                     <i class="fa-solid fa-location-crosshairs fa-lg  " style="color: #e5f1e5;"></i>
+                </div>
+                <div class="ms-3">
+                    <h4 class="fw-bold" style=" font-family: Josefin Sans;">Address</h4>
+                    <p style=" font-family: Josefin Sans;">NYC 4567, PO Berlin</p>
+                </div>
+            </div>
+            
+            <div class="d-flex justify-content-center ">
+                    <div class="d-flex justify-content-center align-items-center" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                        <i class="fa-solid fa-phone fa-lg" style="color: #eaecf1;"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold" style=" font-family: Josefin Sans;">Phone Number</h4>
+                        <p style=" font-family: Josefin Sans;">NYC 4567, PO Berlin</p>
+                    </div>
+            </div>
+
+            <div class="d-flex justify-content-center">
+                    <div class="d-flex justify-content-center align-items-center" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                        <i class="fa-solid fa-envelope fa-lg" style="color: #f0f2f5;"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold" style=" font-family: Josefin Sans;">E Mail</h4>
+                        <p style=" font-family: Josefin Sans;">NYC 4567, PO Berlin</p>
+                    </div>
+            </div>
+         </div>
+
+         <div>
+            <hr style="margin-right: 250px;margin-left: 70px;">
+            <h1 style="margin-left: 70px;font-family: Arvo;" class="fw-bold">Follow Us</h1>
+         </div>
+         <div class="d-flex " style="margin-left: 70px;">
+
+            <div class="d-flex justify-content-center align-items-center me-3" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                        <i class="fa-brands fa-facebook-f fa-lg" style="color: #f1f4f8;"></i>
+            </div>
+            <div class="d-flex justify-content-center align-items-center me-3" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                        <i class="fa-brands fa-instagram fa-lg" style="color: #ffffff;"></i>
+            </div>
+            <div class="d-flex justify-content-center align-items-center me-3" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                        <i class="fa-brands fa-twitter fa-lg" style="color: #f5f7f9;"></i>
+            </div>
+            <div class="d-flex justify-content-center align-items-center" style="width: 50px;height: 50px; border-radius: 50%; background-color: orange;">
+                       <i class="fa-brands fa-youtube fa-lg" style="color: #ffffff;"></i>
+            </div>
+            
+         </div>
+         
+    </div>
+
+
+    <div class="col-6">
+        <div class="border shadow " style="margin: 50px 150px;padding: 15px;width: 500px;">
+            <div style="padding-left: 100px;">
+                <h2 style="font-family: Avro;" class="fw-bolder text-secondary mb-5">Cleint Testimony</h2>
+               <form [formGroup]="testimonyForm" (ngSubmit)="addTestimony()">
+                  <input formControlName="name" type="text" placeholder="Name" name="name" class="mb-3 rounded-2 border border-1 pe-5 pb-2 name"><br>
+                  <input type="text" formControlName="email" placeholder="E Mail" name="email" class="mb-3 rounded-2 border border-1 pe-5 pb-2 name"><br>
+                  <textarea name="message" formControlName="message" id="" class="mb-3 rounded-2 border border-1 pe-5 " placeholder="Message" ></textarea>
+  
+                  <p style="font-family: Avro; font-weight: bold;" class="text-secondary">
+                      By Submitting, Your agreeing <br> the terms and condition of our <br> website. We may use your details <br> in our site
+                  </p>
+                  <button (click)="addTestimony()" class="btn  text-light fw-bolder" style="font-family: Avro;margin-left: 200px; background-color: orange;">Submit</button>
+               </form>
+            </div>
+        </div>
+    </div>
+</div>

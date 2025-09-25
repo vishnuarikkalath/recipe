@@ -1,0 +1,7 @@
+.landingImg{
+    transition: 3s;
+}
+.landingImg:hover{
+    transition:ease-in-out ;
+    rotate: 360deg;
+}

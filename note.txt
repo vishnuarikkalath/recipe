@@ -1,0 +1,13 @@
+-Modules:are used to group components, not standalone components they are part of modules.we can lazyload modules in application.
+   -lazy loading:loading the content of webpages whenever it requires.
+    it is used to reduce intial website loading time
+   -generate module in angular with routing features:ng g m module_name --rouiting
+       -create admin-routing.ts-used to set up path/route of the components inside the module
+       -create admin-module.ts file - used to import common packages needed for components inside the module
+   -generate components inside a module ng g c module_name/components_name --no-standalone
+
+-Lazy load a module in angular : define lazy load steps inside app.routes.ts file
+
+{
+     path :'module-path' , loadChildren:()=>import ("module").then(m=>m.module_name)
+}
